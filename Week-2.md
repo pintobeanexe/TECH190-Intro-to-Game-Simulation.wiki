@@ -1,0 +1,1 @@
+I started to make the pipes using Photoshop and try to understand how to lay out of Unity works, but it is similar to other Adobe software, so I can understand and navigate the layout pretty well.
