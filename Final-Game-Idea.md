@@ -1,5 +1,61 @@
 # Sonic the Hedgehog Inspired 2D Game
 ### Overview
-Sonic will speed through 7 familiar levels like Green Hill Zone, Mushroom Hill Zone, and many more, with each end goal being one of the seven chaos emeralds. One he collects all 7, he transforms into Super Sonic and fights Dr.Robotnik in a massive robot he created.
+This specific game will run like an old Sonic game from the 90's, but it will have the Sonic Advanced model. Sonic will speed through 7 familiar levels like Green Hill Zone, Mushroom Hill Zone, and many more, with each end goal being one of the seven chaos emeralds. One he collects all 7, the final 8th level starts with Sonic transforming into Super Sonic and fights Dr.Robotnik in a massive robot he created and unlocking the true ending.
 
-### 
+### Level 1: Green Hill Zone
+- **Theme:** Lush green hills, palm trees, waterfalls, bright blue skies.
+- **Mechanics Introduced:** Basic running, jumping, spin dash, collecting rings, bouncing on enemies.
+- **Unique Enemies:** Motobug, Buzz Bomber.
+- **Obstacles:** Spikes, moving platforms, swinging bridges.
+- **Chaos Emerald:** Green
+
+### Level 2: Chemical Plant Zone
+- **Theme:** Industrial factory, neon pipes, toxic purple chemicals, fast-moving conveyor belts.
+- **Mechanics Introduced:** Speed boosters, water sections (drowning timer), vertical pipe transport.
+- **Unique Enemies:** Grabber (robotic claw).
+- **Obstacles:** Rising chemical water, moving platforms, crushing pistons.
+- **Chaos Emerald:** Blue
+
+### Level 3: Mystic Ruins Zone
+- **Theme:** Ancient ruins, jungle overgrowth, crumbling platforms, hidden springs.
+- **Mechanics Introduced:** Breakable walls, swinging vines, secret tunnels.
+- **Unique Enemies:** Chameleon robots (turn invisible).
+- **Obstacles:** Collapsing floors, spike pits.
+- **Chaos Emerald:** Purple
+
+### Level 4: Aquatic Reef Zone
+- **Theme:** Underwater caves, coral reefs, bubble streams, sunken ruins.
+- **Mechanics Introduced:** Swimming, bubble shield, water currents, air bubble collecting.
+- **Unique Enemies:** Crabmeat, Jellybots, Piranha robots.
+- **Obstacles:** Strong water currents, whirlpools.
+- **Chaos Emerald:** Cyan
+
+### Level 5: Volcanic Valley Zone
+- **Theme:** Molten caves, erupting volcanoes, lava flows, ash clouds.
+- **Mechanics Introduced:** Fire shield, lava geysers, timed platforming.
+- **Unique Enemies:** Fireball-throwing robots, Magma worms.
+- **Obstacles:** Lava pits, falling debris.
+- **Chaos Emerald:** Red
+
+### Level 6: Sky Fortress Zone
+- **Theme:** Floating airships, cloud platforms, wind turbines, lightning storms.
+- **Mechanics Introduced:** Gravity shifts, wind gusts.
+- **Unique Enemies:** Jetpack robots
+- **Obstacles:** Wind tunnels.
+- **Chaos Emerald:** Yellow
+
+### Level 7: Eggman’s Citadel Zone
+- **Theme:** High-tech fortress, laser grids, conveyor belts, mechanical traps.
+- **Mechanics Introduced:** Security doors, timed lasers, reverse gravity.
+- **Unique Enemies:** Armored sentry bots, Laser drones.
+- **Obstacles:** Moving crushers, laser walls, teleporters.
+- **Chaos Emerald:** White
+
+### Final Showdown
+- When all the chaos emeralds are collected, Super Sonic is unlocked and the final battle commences.
+
+### Possible Bonus Features
+- Extra life after hitting 100 rings
+- Possible item boxes 
+
+### Extra: Each level will borrow songs from the newer Sonic games to make it feel more lively, and I am going to try and make it so that the difficulty for each level increases.
