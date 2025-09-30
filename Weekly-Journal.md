@@ -10,4 +10,4 @@ I was able to finish the bird design and the pipe layout and I managed to get th
 ### Week 4
 I continue with the video trying to finish the game.
 - Noticed that if you capitalize or forget to capitalize even ONE thing in the program, it won't work so being very aware and paying attention is important or else you will have the worst time trying to find your mistake
-- Hard time figuring out why my bird isn't colliding with the pipes
+- Hard time figuring out why my bird isn't colliding with the pipes, but I eventually figured it out.
