@@ -1,6 +1,6 @@
 # Sonic the Hedgehog Inspired 2D Game
 ### Overview
-This specific game will run like an old Sonic game from the 90's, but it will have the Sonic Advanced model. Sonic will speed through 7 familiar levels like Green Hill Zone, Mushroom Hill Zone, and many more, with each end goal being one of the seven chaos emeralds. One he collects all 7, the final 8th level starts with Sonic transforming into Super Sonic and fights Dr.Robotnik in a massive robot he created and unlocking the true ending.
+This specific game will run like an old Sonic game from the 90's, but it will have the Sonic Advanced model. Sonic and his friends will speed through 7 familiar levels like Green Hill Zone, Mushroom Hill Zone, and many more, with each end goal being one of the seven chaos emeralds. Once the player collects all 7, the final 8th level starts with Sonic transforming into Super Sonic, fighting Dr.Robotnik in a massive robot and unlocking the true ending.
 
 ### Level 1: Green Hill Zone
 - **Character:** Sonic
@@ -60,6 +60,10 @@ This specific game will run like an old Sonic game from the 90's, but it will ha
 
 ### Final Showdown
 - When all the chaos emeralds are collected, Super Sonic is unlocked and the final battle commences.
+
+### Endings (Unlocked depending on how the final showdown ends)
+- True ending: Defeat Eggman and cutscene plays with Sonic and his friends running off screen
+- Bad ending, fail to defeat Eggman and the game over screen features Sonic on the ground
 
 ### Possible Bonus Features
 - Extra life after hitting 100 rings
