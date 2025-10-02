@@ -3,20 +3,23 @@
 This specific game will run like an old Sonic game from the 90's, but it will have the Sonic Advanced model. Sonic will speed through 7 familiar levels like Green Hill Zone, Mushroom Hill Zone, and many more, with each end goal being one of the seven chaos emeralds. One he collects all 7, the final 8th level starts with Sonic transforming into Super Sonic and fights Dr.Robotnik in a massive robot he created and unlocking the true ending.
 
 ### Level 1: Green Hill Zone
+- **Character:** Sonic
 - **Theme:** Lush green hills, palm trees, waterfalls, bright blue skies.
 - **Mechanics Introduced:** Basic running, jumping, spin dash, collecting rings, bouncing on enemies.
 - **Unique Enemies:** Motobug, Buzz Bomber.
 - **Obstacles:** Spikes, moving platforms, swinging bridges.
-- **Chaos Emerald:** Green
+- **Chaos Emerald:** Blue
 
 ### Level 2: Chemical Plant Zone
+- **Character:** Tails
 - **Theme:** Industrial factory, neon pipes, toxic purple chemicals, fast-moving conveyor belts.
 - **Mechanics Introduced:** Speed boosters, water sections (drowning timer), vertical pipe transport.
 - **Unique Enemies:** Grabber (robotic claw).
 - **Obstacles:** Rising chemical water, moving platforms, crushing pistons.
-- **Chaos Emerald:** Blue
+- **Chaos Emerald:** Yellow
 
 ### Level 3: Mystic Ruins Zone
+- **Character:** Knuckles
 - **Theme:** Ancient ruins, jungle overgrowth, crumbling platforms, hidden springs.
 - **Mechanics Introduced:** Breakable walls, swinging vines, secret tunnels.
 - **Unique Enemies:** Chameleon robots (turn invisible).
@@ -24,6 +27,7 @@ This specific game will run like an old Sonic game from the 90's, but it will ha
 - **Chaos Emerald:** Purple
 
 ### Level 4: Aquatic Reef Zone
+- **Character:** Amy
 - **Theme:** Underwater caves, coral reefs, bubble streams, sunken ruins.
 - **Mechanics Introduced:** Swimming, bubble shield, water currents, air bubble collecting.
 - **Unique Enemies:** Crabmeat, Jellybots, Piranha robots.
@@ -31,6 +35,7 @@ This specific game will run like an old Sonic game from the 90's, but it will ha
 - **Chaos Emerald:** Cyan
 
 ### Level 5: Volcanic Valley Zone
+- **Character:** Shadow
 - **Theme:** Molten caves, erupting volcanoes, lava flows, ash clouds.
 - **Mechanics Introduced:** Fire shield, lava geysers, timed platforming.
 - **Unique Enemies:** Fireball-throwing robots, Magma worms.
@@ -42,7 +47,7 @@ This specific game will run like an old Sonic game from the 90's, but it will ha
 - **Mechanics Introduced:** Gravity shifts, wind gusts.
 - **Unique Enemies:** Jetpack robots
 - **Obstacles:** Wind tunnels.
-- **Chaos Emerald:** Yellow
+- **Chaos Emerald:** White
 
 ### Level 7: Eggman’s Citadel Zone
 - **Theme:** High-tech fortress, laser grids, conveyor belts, mechanical traps.
