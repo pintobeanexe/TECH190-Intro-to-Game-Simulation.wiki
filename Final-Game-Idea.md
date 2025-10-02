@@ -2,6 +2,14 @@
 ### Overview
 This specific game will run like an old Sonic game from the 90's, but it will have the Sonic Advanced model. Sonic will speed through 7 familiar levels like Green Hill Zone, Mushroom Hill Zone, and many more, with each end goal being one of the seven chaos emeralds. One he collects all 7, the final 8th level starts with Sonic transforming into Super Sonic and fights Dr.Robotnik in a massive robot he created and unlocking the true ending.
 
+Sonic
+Tails
+Knuckles
+Amy
+Shadow
+Silver
+Blaze
+
 ### Level 1: Green Hill Zone
 - **Character:** Sonic
 - **Theme:** Lush green hills, palm trees, waterfalls, bright blue skies.
@@ -32,7 +40,7 @@ This specific game will run like an old Sonic game from the 90's, but it will ha
 - **Mechanics Introduced:** Swimming, bubble shield, water currents, air bubble collecting.
 - **Unique Enemies:** Crabmeat, Jellybots, Piranha robots.
 - **Obstacles:** Strong water currents, whirlpools.
-- **Chaos Emerald:** Cyan
+- **Chaos Emerald:** Green
 
 ### Level 5: Volcanic Valley Zone
 - **Character:** Shadow
@@ -43,13 +51,15 @@ This specific game will run like an old Sonic game from the 90's, but it will ha
 - **Chaos Emerald:** Red
 
 ### Level 6: Sky Fortress Zone
+- **Character:** Rouge
 - **Theme:** Floating airships, cloud platforms, wind turbines, lightning storms.
 - **Mechanics Introduced:** Gravity shifts, wind gusts.
 - **Unique Enemies:** Jetpack robots
 - **Obstacles:** Wind tunnels.
-- **Chaos Emerald:** White
+- **Chaos Emerald:** Cyan
 
 ### Level 7: Eggman’s Citadel Zone
+- **Character:** Silver
 - **Theme:** High-tech fortress, laser grids, conveyor belts, mechanical traps.
 - **Mechanics Introduced:** Security doors, timed lasers, reverse gravity.
 - **Unique Enemies:** Armored sentry bots, Laser drones.
