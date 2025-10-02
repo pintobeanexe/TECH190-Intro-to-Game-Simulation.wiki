@@ -2,14 +2,6 @@
 ### Overview
 This specific game will run like an old Sonic game from the 90's, but it will have the Sonic Advanced model. Sonic will speed through 7 familiar levels like Green Hill Zone, Mushroom Hill Zone, and many more, with each end goal being one of the seven chaos emeralds. One he collects all 7, the final 8th level starts with Sonic transforming into Super Sonic and fights Dr.Robotnik in a massive robot he created and unlocking the true ending.
 
-Sonic
-Tails
-Knuckles
-Amy
-Shadow
-Silver
-Blaze
-
 ### Level 1: Green Hill Zone
 - **Character:** Sonic
 - **Theme:** Lush green hills, palm trees, waterfalls, bright blue skies.
