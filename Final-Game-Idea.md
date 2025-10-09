@@ -2,6 +2,20 @@
 ### Overview
 This specific game will run like an old Sonic game from the 90's, but it will have the Sonic Advanced model. Sonic and his friends will speed through 7 familiar levels like Green Hill Zone, Mushroom Hill Zone, and many more, with each end goal being one of the seven chaos emeralds. Once the player collects all 7, the final 8th level starts with Sonic transforming into Super Sonic, fighting Dr.Robotnik in a massive robot and unlocking the true ending.
 
+### Title Screen
+- Going to be similar a simple start screen with simple animations, similar to the Sonic Advanced style
+
+### Animations
+- **Animation 1:** Sonic is sleeping, while Eggman flies overhead, causing Sonic to wake up and chase after him.
+- After beating every level, Sonic meets up with one of the characters (Knuckles, Tails, etc) and they run forward after a brief interaction. This leads into the player being able to play as the additional character.
+
+### Mechanics
+- Run (Acceleration overtime)
+- Jumping (Can also be used to destroy bots)
+- Crouching/Roll
+- Special Attack (Only applies to specific characters)
+
+
 ### Level 1: Green Hill Zone
 - **Character:** Sonic
 - **Theme:** Lush green hills, palm trees, waterfalls, bright blue skies.
