@@ -6,7 +6,7 @@ This specific game will run like an old Sonic game from the 90's, but it will ha
 - Going to be similar a simple start screen with simple animations, similar to the Sonic Advanced style
 
 ### Animations
-- **Animation 1:** Sonic is sleeping, while Eggman flies overhead, causing Sonic to wake up and chase after him.
+- Introduction animation features Sonic sleeping. Eggman flies overhead, causing Sonic to wake up and chase after him.
 - After beating every level, Sonic meets up with one of the characters (Knuckles, Tails, etc) and they run forward after a brief interaction. This leads into the player being able to play as the additional character.
 
 ### Mechanics
