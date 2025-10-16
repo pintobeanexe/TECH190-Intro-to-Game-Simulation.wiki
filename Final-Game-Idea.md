@@ -1,6 +1,6 @@
 # Sonic the Hedgehog Inspired 2D Game
 ### Overview
-This specific game will run like an old Sonic game from the 90's, but it will have the Sonic Advanced model. Sonic and his friends will speed through 7 familiar levels like Green Hill Zone, Mushroom Hill Zone, and many more, with each end goal being one of the seven chaos emeralds. Once the player collects all 7, the final 8th level starts with Sonic transforming into Super Sonic, fighting Dr.Robotnik in a massive robot and unlocking the true ending.
+This specific game will run like an old Sonic game from the 90's, but it will have the Sonic Advanced model. Sonic and his friends will speed through 4 familiar levels, with each end goal being the seven chaos emeralds. Once the player collects all 7, the final 8th level starts with Sonic transforming into Super Sonic, fighting Dr.Robotnik in a massive robot and unlocking the true ending.
 
 ### Title Screen
 - Going to be similar a simple start screen with simple animations, similar to the Sonic Advanced style
