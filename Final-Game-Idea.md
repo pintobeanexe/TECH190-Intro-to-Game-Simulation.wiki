@@ -30,7 +30,7 @@ This specific game will run like an old Sonic game from the 90's, but it will ha
 - **Mechanics Introduced:** Speed boosters, water sections (drowning timer), vertical pipe transport.
 - **Unique Enemies:** Grabber (robotic claw).
 - **Obstacles:** Rising chemical water, moving platforms, crushing pistons.
-- **Chaos Emerald:** Yellow
+- **Chaos Emerald:** Yellow, White
 
 ### Level 3: Mystic Ruins Zone
 - **Character:** Knuckles
@@ -38,7 +38,7 @@ This specific game will run like an old Sonic game from the 90's, but it will ha
 - **Mechanics Introduced:** Breakable walls, swinging vines, secret tunnels.
 - **Unique Enemies:** Chameleon robots (turn invisible).
 - **Obstacles:** Collapsing floors, spike pits.
-- **Chaos Emerald:** Purple
+- **Chaos Emerald:** Purple, Cyan
 
 ### Level 4: Aquatic Reef Zone
 - **Character:** Amy
@@ -46,31 +46,7 @@ This specific game will run like an old Sonic game from the 90's, but it will ha
 - **Mechanics Introduced:** Swimming, bubble shield, water currents, air bubble collecting.
 - **Unique Enemies:** Crabmeat, Jellybots, Piranha robots.
 - **Obstacles:** Strong water currents, whirlpools.
-- **Chaos Emerald:** Green
-
-### Level 5: Volcanic Valley Zone
-- **Character:** Shadow
-- **Theme:** Molten caves, erupting volcanoes, lava flows, ash clouds.
-- **Mechanics Introduced:** Fire shield, lava geysers, timed platforming.
-- **Unique Enemies:** Fireball-throwing robots, Magma worms.
-- **Obstacles:** Lava pits, falling debris.
-- **Chaos Emerald:** Red
-
-### Level 6: Sky Fortress Zone
-- **Character:** Rouge
-- **Theme:** Floating airships, cloud platforms, wind turbines, lightning storms.
-- **Mechanics Introduced:** Gravity shifts, wind gusts.
-- **Unique Enemies:** Jetpack robots
-- **Obstacles:** Wind tunnels.
-- **Chaos Emerald:** Cyan
-
-### Level 7: Eggman’s Citadel Zone
-- **Character:** Silver
-- **Theme:** High-tech fortress, laser grids, conveyor belts, mechanical traps.
-- **Mechanics Introduced:** Security doors, timed lasers, reverse gravity.
-- **Unique Enemies:** Armored sentry bots, Laser drones.
-- **Obstacles:** Moving crushers, laser walls, teleporters.
-- **Chaos Emerald:** White
+- **Chaos Emerald:** Green, Red
 
 ### Final Showdown
 - When all the chaos emeralds are collected, Super Sonic is unlocked and the final battle commences.
